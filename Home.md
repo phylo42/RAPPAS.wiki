@@ -11,7 +11,7 @@ You will find here tutorials describing use cases of RAPPAS as well as comments 
 
 ## Debian distributions (Debian, Ubuntu, Mint ...)
 
-If not already done, please install the OpenJDK libraries of the proprietary Oracle JDK 1.8.
+1. If not already done, please install the OpenJDK libraries of the proprietary Oracle JDK 1.8.
 
 Using OpenJDK 1.8:
 ```
@@ -32,7 +32,7 @@ sudo apt-get install oracle-java8-installer
 sudo apt-get install oracle-java8-set-default
 ```
 
-Installation of Apache Ant:
+2. Install Apache Ant:
 ```
 sudo apt-get install ant
 ```
@@ -43,6 +43,18 @@ java version "1.8.0_161"          <<--- the version must be > 1.8.x
 Java(TM) SE Runtime Environment (build 1.8.0_161-b12)
 Java HotSpot(TM) 64-Bit Server VM (build 25.161-b12, mixed mode)
 ``` 
+
+3. Download and build RAPPAS
+```
+git clone -b master https://github.com/blinard-BIOINFO/RAPPAS.git
+cd RAPPAS && ant -f build-cli.xml
+```
+
+4. Test RAPPAS executable
+If everything went fine, you should be able to launch RAPPAS.
+A simple test can be to display its help page:
+`java -jar dist/RAPPAS.jar -h`
+Note: `java -jar XXX.jar` calls the java interpreter on a jar archive. Any RAPPAS command-line option must appear after these elements.
 
 ## MAC OS
 
@@ -61,6 +73,16 @@ java version "1.8.0_161"          <<--- the version must be > 1.8.x
 Java(TM) SE Runtime Environment (build 1.8.0_161-b12)
 Java HotSpot(TM) 64-Bit Server VM (build 25.161-b12, mixed mode)
 ``` 
+
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+It's a medium sized download which took me 10min to download and install. Just follow the process which involves installing various components. If you already have brew installed, make sure it's up to date by executing:
+
+brew update
+Once installed you can simply type:
+
+brew install ant
+
+
 
 ## Tutorial n°1: Accurate identification of viruses
 
