@@ -3,19 +3,19 @@
 You will find here tutorials describing use cases of RAPPAS as well as comments on the different analysis options it provides. All tutorials are valid for a UNIX or MAC operating system. RAPPAS can be installed on Windows systems but you will need to adapt the following commands accordingly.
 
 # Table of contents
-1. [Detailed Installation](#installation)
+A. [Detailed Installation](#installation)
 
 * [Linux](#installation_linux)
 * [MAC OS](#installation_mac)
 
-2. [Tutorials](#tutorials)
+B. [Tutorials](#tutorials)
 
 *[Tutorial n°1: Viral reads identification](#tuto1)
 *[Tutorial n°2: Bacterial diversity (from 16S rRNA)](#tuto2)
 
-3. [Comments on ancestral sequence reconstruction](#asr)
+C. [Comments on ancestral sequence reconstruction](#asr)
 
-4. [A non-exhaustive list of other software related to phylogenetic placements](#other_soft)
+D. [A non-exhaustive list of other software related to phylogenetic placements](#other_soft)
 
 *[Placements post-analysis](#placement_postanalysis)
 *[Placements visualisation](#placement_visualisation)
