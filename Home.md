@@ -1,15 +1,28 @@
-# Welcome to the RAPPAS wiki!
+## Welcome to the RAPPAS wiki!
 
-## Tutorial
+You will find here tutorials describing use cases of RAPPAS as well as comments on the different analysis options it provides.
 
-# A dataset of bacterial 16S rRNA
+## Tutorials
+
+# Tutorial n°1: Accurate identification of viruses
+
+
+# Tutorial n°2: Diversity estimation using bacterial 16S rRNAs
 
 # Build the RAPPAS database
 
-# Place metagenomic reads
+# Placement of metagenomic reads
+
+# Post-analysis of the result and diversity measures
 
 ## Comments on PhyML / PAML
 
 
-## Post-analysis of phylogenetic placements
+## A non-exhaustive list of software related to phylogenetic placements
+
+# Alternatives to RAPPAS
+
+# Placement post-analysis 
+
+# Placement visualisation 
 
