@@ -2,6 +2,14 @@
 
 ## Tutorial
 
+# A dataset of bacterial 16S rRNA
+
+# Build the RAPPAS database
+
+# Place metagenomic reads
+
 ## Comments on PhyML / PAML
 
-## External tools related to placements
+
+## Post-analysis of phylogenetic placements
+
