@@ -155,10 +155,9 @@ java -Xmx8G -jar ../../RAPPAS/dist/RAPPAS.jar -m p -d XXX.union -q sample.fasta
 This produce a 'sample.fasta.jplace' file in the log directory
 
 
-# Comments on ancestral sequence reconstruction<a name="asr"></a>(#other_soft)
-*[Placements post-analysis](#placement_postanalysis)
+# Comments on ancestral sequence reconstruction<a name="asr"></a>
 
-# A non-exhaustive list of other software related to phylogenetic placements<a name="other_soft">
+# A non-exhaustive list of software related to phylogenetic placements<a name="other_soft">
 
 ## Placement post-analysis <a name="placement_postanalysis">
 
