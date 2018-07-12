@@ -1,6 +1,8 @@
 # Welcome to the RAPPAS wiki!
 
-You will find here tutorials describing use cases of RAPPAS as well as comments on the different analysis options it provides. All tutorials are valid for a UNIX or MAC operating system. RAPPAS can be installed on Windows systems but you will need to adapt the following commands accordingly.
+You will find here tutorials describing use cases of RAPPAS as well as comments on the different analysis options it provides. All tutorials are valid for a UNIX or MAC operating system.
+
+RAPPAS can be installed and run on Windows but you will need to adapt the commands accordingly.
 
 # Table of contents
 A. [Detailed Installation](#installation)
