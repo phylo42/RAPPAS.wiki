@@ -4,22 +4,20 @@ You will find here tutorials describing use cases of RAPPAS as well as comments 
 
 # Table of contents
 A. [Detailed Installation](#installation)
-
 * [Linux](#installation_linux)
 * [MAC OS](#installation_mac)
 
 B. [Tutorials](#tutorials)
-
-*[Tutorial n°1: Viral reads identification](#tuto1)
-*[Tutorial n°2: Bacterial diversity (from 16S rRNA)](#tuto2)
+* [Tutorial n°1: Viral reads identification](#tuto1)
+* [Tutorial n°2: Bacterial diversity (from 16S rRNA)](#tuto2)
 
 C. [Comments on ancestral sequence reconstruction](#asr)
 
 D. [A non-exhaustive list of other software related to phylogenetic placements](#other_soft)
+* [Placements post-analysis](#placement_postanalysis)
+* [Placements visualisation](#placement_visualisation)
+* [Alternatives to RAPPAS](#placement_alternatives)
 
-*[Placements post-analysis](#placement_postanalysis)
-*[Placements visualisation](#placement_visualisation)
-*[Alternatives to RAPPAS](#placement_alternatives)
 
 # Detailed installation<a name="installation"></a>
 
