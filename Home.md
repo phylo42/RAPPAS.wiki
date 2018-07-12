@@ -58,30 +58,39 @@ Note: `java -jar XXX.jar` calls the java interpreter on a jar archive. Any RAPPA
 
 ## MAC OS
 
-If not already done, please install the OpenJDK libraries of the proprietary Oracle JDK 1.8.
-
+1. If not already done, install the OpenJDK libraries of the proprietary Oracle JDK 1.8.
 Download the JDK from the [Oracle JDK 8 webpage](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
-Unpack the jdk by running the file `jdk-8uxxx-macosx-x64.dmg`.
 
-Your JDK is installed. Note that you may have to explicitely export the JDK with the command:
+2. Unpack the jdk by running the file `jdk-8uxxx-macosx-x64.dmg`.
+
+3.Your JDK is installed. Note that you may have to explicitely export the JDK with the command:
 `export JAVA_HOME=/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home`
-To avoid to reproduced this step, just add the line in your bash profile.
+To avoid to reproduced this step, just add this line in your bash profile.
 
-If everything went fine, the command `java -v` should return lines similar to:
+4. If everything went fine, the command `java -v` should return lines similar to:
 ```
 java version "1.8.0_161"          <<--- the version must be > 1.8.x
 Java(TM) SE Runtime Environment (build 1.8.0_161-b12)
 Java HotSpot(TM) 64-Bit Server VM (build 25.161-b12, mixed mode)
 ``` 
-
+5. Ant is bundle with the latest version of MAC OS. But if your need to install it:
+```
+#install brew if not already done
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-It's a medium sized download which took me 10min to download and install. Just follow the process which involves installing various components. If you already have brew installed, make sure it's up to date by executing:
-
 brew update
-Once installed you can simply type:
-
 brew install ant
+```
+6. Download and build RAPPAS
+```
+git clone -b master https://github.com/blinard-BIOINFO/RAPPAS.git
+cd RAPPAS && ant -f build-cli.xml
+```
 
+7. Test RAPPAS executable
+If everything went fine, you should be able to launch RAPPAS.
+A simple test can be to display its help page:
+`java -jar dist/RAPPAS.jar -h`
+Note: `java -jar XXX.jar` calls the java interpreter on a jar archive. Any RAPPAS command-line option must appear after these elements.
 
 
 ## Tutorial n°1: Accurate identification of viruses
