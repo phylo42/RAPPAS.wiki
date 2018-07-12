@@ -36,6 +36,7 @@ Installation of Apache Ant:
 ```
 sudo apt-get install ant
 ```
+
 If everything went fine, the command `java -version` should return lines similar to:
 ```
 java version "1.8.0_161"          <<--- the version must be > 1.8.x
@@ -47,6 +48,19 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.161-b12, mixed mode)
 
 If not already done, please install the OpenJDK libraries of the proprietary Oracle JDK 1.8.
 
+Download the JDK from the [Oracle JDK 8 webpage](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+Unpack the jdk by running the file `jdk-8uxxx-macosx-x64.dmg`.
+
+Your JDK is installed. Note that you may have to explicitely export the JDK with the command:
+`export JAVA_HOME=/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home`
+To avoid to reproduced this step, just add the line in your bash profile.
+
+If everything went fine, the command `java -v` should return lines similar to:
+```
+java version "1.8.0_161"          <<--- the version must be > 1.8.x
+Java(TM) SE Runtime Environment (build 1.8.0_161-b12)
+Java HotSpot(TM) 64-Bit Server VM (build 25.161-b12, mixed mode)
+``` 
 
 ## Tutorial n°1: Accurate identification of viruses
 
