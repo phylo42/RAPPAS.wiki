@@ -4,16 +4,16 @@ You will find here tutorials describing use cases of RAPPAS as well as comments 
 
 # Table of contents
 1. [Detailed Installation](#installation)
-   * [Linux](#installation_linux)
-   * [MAC OS](#installation_mac)
+* [Linux](#installation_linux)
+* [MAC OS](#installation_mac)
 2. [Tutorials](#tutorials)
-    *[Tutorial n°1: Viral reads identification](#tuto1)
-    *[Tutorial n°2: Bacterial diversity (from 16S rRNA)](#tuto2)
+*[Tutorial n°1: Viral reads identification](#tuto1)
+*[Tutorial n°2: Bacterial diversity (from 16S rRNA)](#tuto2)
 3. [Comments on ancestral sequence reconstruction](#asr)
 4. [A non-exhaustive list of other software related to phylogenetic placements](#other_soft)
-    *[Placements post-analysis](#placement_postanalysis)
-    *[Placements visualisation](#placement_visualisation)
-    *[Alternatives to RAPPAS](#placement_alternatives)
+*[Placements post-analysis](#placement_postanalysis)
+*[Placements visualisation](#placement_visualisation)
+*[Alternatives to RAPPAS](#placement_alternatives)
 
 # Detailed installation<a name="installation"></a>
 
@@ -112,7 +112,7 @@ Note: `java -jar XXX.jar` calls the java interpreter on a jar archive. Any RAPPA
 ## Tutorial n°1: Accurate identification of viruses<a name="tuto1"></a>
 
 
-## Tutorial n°2: Diversity estimation using bacterial 16S rRNAs<a name="tutos2"></a>
+## Tutorial n°2: Diversity estimation using bacterial 16S rRNAs<a name="tuto2"></a>
 
 This tutorial is an analogue to the tutorial provided on [this page](http://fhcrc.github.io/microbiome-demo/).
 It represents a typical case of bacterial community analysis.
@@ -151,19 +151,14 @@ java -Xmx8G -jar ../../RAPPAS/dist/RAPPAS.jar -m p -d XXX.union -q sample.fasta
 This produce a 'sample.fasta.jplace' file in the log directory
 
 
+# Comments on ancestral sequence reconstruction<a name="asr"></a>(#other_soft)
+*[Placements post-analysis](#placement_postanalysis)
 
-## Build the RAPPAS database
+# A non-exhaustive list of other software related to phylogenetic placements<a name="other_soft">
 
-## Placement of metagenomic reads
+## Placement post-analysis <a name="placement_postanalysis">
 
-## Post-analysis of the result and diversity measures
+## Placement visualisation <a name="placement_visualisation">
 
-# Comments on ancestral sequence reconstruction
+## Alternatives to RAPPAS <a name="placement_alternatives">
 
-# A non-exhaustive list of other software related to phylogenetic placements
-
-## Placement post-analysis 
-
-## Placement visualisation 
-
-## Alternatives to RAPPAS
