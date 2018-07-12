@@ -2,12 +2,16 @@
 
 You will find here tutorials describing use cases of RAPPAS as well as comments on the different analysis options it provides. All tutorials are valid for a UNIX or MAC operating system. RAPPAS can be installed on Windows systems but you will need to adapt the following commands accordingly.
 
-# Prerequisites
+# Tutorials
+
+## Prerequisites
 
 - RAPPAS compilation requires a clean JDK 1.8 javac compiler installation. Java >=1.8 is a compulsory requirement as some operations are based on Lambda expressions.
 - Apache Ant is used to facilitate the compilation.
 
-We provide instructions for Debian-based Linux distributions. For compiling Java sources with Apache Ant on other operating systems, please perform analogous operations on your system.
+## Debian distributions (Debian, Ubuntu, Mint ...)
+
+If not already done, please install the OpenJDK libraries of the proprietary Oracle JDK 1.8.
 
 Using OpenJDK 1.8:
 ```
@@ -32,9 +36,17 @@ Installation of Apache Ant:
 ```
 sudo apt-get install ant
 ```
+If everything went fine, the command `java -version` should return lines similar to:
+```
+java version "1.8.0_161"          <<--- the version must be > 1.8.x
+Java(TM) SE Runtime Environment (build 1.8.0_161-b12)
+Java HotSpot(TM) 64-Bit Server VM (build 25.161-b12, mixed mode)
+``` 
 
+## MAC OS
 
-# Tutorials
+If not already done, please install the OpenJDK libraries of the proprietary Oracle JDK 1.8.
+
 
 ## Tutorial n°1: Accurate identification of viruses
 
