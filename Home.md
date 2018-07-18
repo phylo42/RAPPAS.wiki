@@ -211,6 +211,12 @@ guppy kr src/*.jplace
 
 ## Placement visualisation
 
+| Package | Website                                                                             | Language | Interactive tree interface | Figure generation |
+|:-------:|-------------------------------------------------------------------------------------|:--------:|:--------------------------:|:-----------------:|
+| iTol    | [link](http://itol.embl.de/)                                                        |  website |              X             |         X         |
+| ggtree  | [link](https://besjournals.onlinelibrary.wiley.com/doi/abs/10.1111/2041-210X.12628) |     R    |                            |         X         |
+| BoSSA   | [link](https://github.com/Pbdas/epa-ng)                                             |     R    |                            |         X         |
+
 <a name="placement_alternatives">
 
 ## Alternatives to RAPPAS 
