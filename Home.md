@@ -5,11 +5,13 @@ You will find here tutorials describing use cases of RAPPAS as well as comments 
 RAPPAS can be installed and run on Windows but you will need to adapt the commands accordingly.
 
 # Table of contents
-A. [Detailed Installation](#installation)
+(#installation)
+A. [Detailed Installation]
 * [Linux](#installation_linux)
 * [MAC OS](#installation_mac)
 
-B. [Tutorials](#tutorials)
+(#tutorials)
+B. [Tutorials]
 * [Tutorial n°1: Viral reads identification](#tuto1)
 * [Tutorial n°2: Bacterial diversity (from 16S rRNA)](#tuto2)
 
