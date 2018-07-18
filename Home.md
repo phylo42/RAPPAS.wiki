@@ -201,6 +201,13 @@ guppy kr src/*.jplace
 
 ## Placement post-analysis <a name="placement_postanalysis">
 
+| Package | Website                                                           | Language | jplace manipulation | Distance measures | Drawing capacities |
+|:-------:|-------------------------------------------------------------------|:--------:|:-------------------:|:-----------------:|:------------------:|
+| GUPPY   | [link](https://matsen.github.io/pplacer/generated_rst/guppy.html) | Python   |          X          |         x         |                    |
+| Genesis | [link](http://genesis-lib.org/)                                   | C++      |          X          |         x         |          X         |
+| BoSSA   | [link](https://cran.r-project.org/web/packages/BoSSA/BoSSA.pdf)   | R        |          X          |         x         |          X         |
+| gappa   | [link](https://github.com/lczech/gappa)                           | C++      |          X          |         x         |          X         |
+
 ## Placement visualisation <a name="placement_visualisation">
 
 ## Alternatives to RAPPAS <a name="placement_alternatives">
