@@ -203,12 +203,17 @@ guppy kr src/*.jplace
 
 | Package | Website                                                           | Language | jplace manipulation | Distance measures | Drawing capacities |
 |:-------:|-------------------------------------------------------------------|:--------:|:-------------------:|:-----------------:|:------------------:|
-| GUPPY   | [link](https://matsen.github.io/pplacer/generated_rst/guppy.html) | Python   |          X          |         x         |                    |
-| Genesis | [link](http://genesis-lib.org/)                                   | C++      |          X          |         x         |          X         |
-| BoSSA   | [link](https://cran.r-project.org/web/packages/BoSSA/BoSSA.pdf)   | R        |          X          |         x         |          X         |
-| gappa   | [link](https://github.com/lczech/gappa)                           | C++      |          X          |         x         |          X         |
+| GUPPY   | [link](https://matsen.github.io/pplacer/generated_rst/guppy.html) | Python   |          X          |         X         |                    |
+| Genesis | [link](http://genesis-lib.org/)                                   | C++      |          X          |         X         |          X         |
+| BoSSA   | [link](https://cran.r-project.org/web/packages/BoSSA/BoSSA.pdf)   | R        |          X          |         X         |          X         |
+| gappa   | [link](https://github.com/lczech/gappa)                           | C++      |          X          |         X         |          X         |
 
 ## Placement visualisation <a name="placement_visualisation">
 
 ## Alternatives to RAPPAS <a name="placement_alternatives">
-
+|   Package   | Website                                                              | Language | Alignment-free | Scalable to NGS |
+|:-----------:|----------------------------------------------------------------------|:--------:|:--------------:|-----------------|
+| RAPPAS      | [link](https://github.com/blinard-BIOINFO/RAPPAS)                    |   Java   |        X       |        X        |
+| EPA (RAxML) | [link](https://sco.h-its.org/exelixis/web/software/raxml/index.html) |     C    |                |                 |
+| PPlacer     | [link](http://matsen.github.io/pplacer/)                             |     C    |                |                 |
+| EPA-ng      | [link](https://github.com/Pbdas/epa-ng)                              |    C++   |                |        X        |
