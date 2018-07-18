@@ -148,11 +148,11 @@ cd ../tutorials/tutorial_2
 ```
 java -Xmx8G -jar ../../RAPPAS/dist/RAPPAS.jar -m b -w ./ -k 8 -r refalign.fasta -t reftree.nwk -s nucl -b 
 ```
-Essential points:
-* **The '-Xmx' option**:
-* **The 'w' option**:
-* **Impact of the '-k' parameter**:
-* **The '-b' option**:
+Comments on parameters:
+* The '-Xmx' option: sets the maximum amount of memory that can be accessed by the process. For instance, -Xmx1024m allocated a maximum of 1Gb, -Xmx16G wouls allow a maximum of 16Gb ...
+* The 'w' option: sets the working directory, in ths directory are created temporary and log files related to the database construction. At the end, the database file itself is also created in this directory. 
+* Impact of the '-k' parameter: higher values of k involve higher memory requirement (adapt the Xmx option accordingly). The impact of the size of k is reference dataset dependant, but for classical taxonomic markers (16S rRNAS, cox1, rbcl...) we observed very limited differences between different values of k (see RAPPAS manuscript).  k=8 is default and should be fine for many applications.
+* The '-b' option: sets the path to the binary of PhyML or PAML which is called during the step of ancestral sequence reconstruction. In our tests, PhyML was much faster than PAML but requires more memory. We recommend to use PhyML in most cases and try PAML only when very large reference trees and long reference alignments are considered.
 
 
 3. Place the 1,000,000 amplicons of the sample
