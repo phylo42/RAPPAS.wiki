@@ -194,12 +194,14 @@ pip3 install guppy          #for python 3
 guppy kr src/*.jplace
 ```
 
+<a name="asr"></a>
+# Comments on ancestral sequence reconstruction
 
-# Comments on ancestral sequence reconstruction<a name="asr"></a>
+<a name="other_soft">
+# A non-exhaustive list of software related to phylogenetic placements
 
-# A non-exhaustive list of software related to phylogenetic placements<a name="other_soft">
-
-## Placement post-analysis <a name="placement_postanalysis">
+<a name="placement_postanalysis">
+## Placement post-analysis 
 
 | Package | Website                                                           | Language | jplace manipulation | Distance measures | Drawing capacities |
 |:-------:|-------------------------------------------------------------------|:--------:|:-------------------:|:-----------------:|:------------------:|
@@ -208,9 +210,12 @@ guppy kr src/*.jplace
 | BoSSA   | [link](https://cran.r-project.org/web/packages/BoSSA/BoSSA.pdf)   | R        |          X          |         X         |          X         |
 | gappa   | [link](https://github.com/lczech/gappa)                           | C++      |          X          |         X         |          X         |
 
-## Placement visualisation <a name="placement_visualisation">
+<a name="placement_visualisation">
+## Placement visualisation
 
-## Alternatives to RAPPAS <a name="placement_alternatives">
+<a name="placement_alternatives">
+## Alternatives to RAPPAS 
+
 |   Package   | Website                                                              | Language | Alignment-free | Scalable to NGS |
 |:-----------:|----------------------------------------------------------------------|:--------:|:--------------:|-----------------|
 | RAPPAS      | [link](https://github.com/blinard-BIOINFO/RAPPAS)                    |   Java   |        X       |        X        |
