@@ -175,7 +175,7 @@ In this example, the exploitation of phylogenetic placement results is based on 
 To know more about the statistics behind these measure, please read the documentation of [Masten and Gallagher](https://matsen.github.io/pplacer/generated_rst/guppy.html).
 
 This package is only one of the possible package dedicated to the analysis of phylogenetic placement results.
-Visit the bottom of this page to find a more extensive list of packages in different languages (R, C++, ...).
+Visit the bottom of this page to find a [more extensive list](#placement_postanalysis) of packages in different languages (R, C++, ...).
 
 Note that the commands below are valid in Linux, search for equivalent commands if you are in MAC OS.
 The package is written in Python.
