@@ -216,7 +216,7 @@ guppy kr src/*.jplace
 ## Alternatives to RAPPAS 
 
 |   Package   | Website                                                              | Language | Alignment-free | Scalable to NGS |
-|:-----------:|----------------------------------------------------------------------|:--------:|:--------------:|-----------------|
+|:-----------:|----------------------------------------------------------------------|:--------:|:--------------:|:-----------------:|
 | RAPPAS      | [link](https://github.com/blinard-BIOINFO/RAPPAS)                    |   Java   |        X       |        X        |
 | EPA (RAxML) | [link](https://sco.h-its.org/exelixis/web/software/raxml/index.html) |     C    |                |                 |
 | PPlacer     | [link](http://matsen.github.io/pplacer/)                             |     C    |                |                 |
