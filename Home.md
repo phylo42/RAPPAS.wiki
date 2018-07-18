@@ -195,12 +195,15 @@ guppy kr src/*.jplace
 ```
 
 <a name="asr"></a>
+
 # Comments on ancestral sequence reconstruction
 
 <a name="other_soft">
+
 # A non-exhaustive list of software related to phylogenetic placements
 
 <a name="placement_postanalysis">
+
 ## Placement post-analysis 
 
 | Package | Website                                                           | Language | jplace manipulation | Distance measures | Drawing capacities |
@@ -211,9 +214,11 @@ guppy kr src/*.jplace
 | gappa   | [link](https://github.com/lczech/gappa)                           | C++      |          X          |         X         |          X         |
 
 <a name="placement_visualisation">
+
 ## Placement visualisation
 
 <a name="placement_alternatives">
+
 ## Alternatives to RAPPAS 
 
 |   Package   | Website                                                              | Language | Alignment-free | Scalable to NGS |
