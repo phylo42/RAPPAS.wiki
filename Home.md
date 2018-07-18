@@ -123,10 +123,10 @@ Note: `java -jar XXX.jar` calls the java interpreter on a jar archive. Any RAPPA
 # Tutorials
 
 <a name="tuto1"></a>
-## Tutorial n°1: Accurate identification of viruses
+## Tutorial n°1: Accurate placement of Hepathitis C Virus
 
 <a name="tuto2"></a>
-## Tutorial n°2: Diversity estimation using bacterial 16S rRNAs
+## Tutorial n°2: Diversity estimation based on 16S rRNAs barcodes
 
 This tutorial is an analogue to the tutorial provided on [this page](http://fhcrc.github.io/microbiome-demo/).
 It represents a typical case of bacterial community analysis.
@@ -169,9 +169,13 @@ This produces a 'sample.fasta.jplace' file in the "/log" directory of the workin
 The 'jplace' format has a published file specification ([manuscript](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0031009)). 
 The result file can be consequently loaded in many external software allowing the exploitation of the placement results.
 
-**4. Basic Diversity analysis**
+**4. Basic diversity analysis**
 
-In this example, the exploitation of phylogenetic placement results is based on the [GUPPY package](https://matsen.github.io/pplacer/generated_rst/guppy.html#introduction). It allows to produce different diversity indexes (OTU alpha diversity, Unifrac-like measures...) but also to compare the taxonomic content of different samples (not explored here).
+In this example, the exploitation of phylogenetic placement results is based on the [GUPPY package](https://matsen.github.io/pplacer/generated_rst/guppy.html#introduction). It allows to produce different diversity indexes (OTU alpha diversity, Unifrac-like measures...).
+To know more about the statistics behind these measure, please read the documentation of [Masten and Gallagher](https://matsen.github.io/pplacer/generated_rst/guppy.html).
+
+This package is only one of the possible package dedicated to the analysis of phylogenetic placement results.
+Visit the bottom of this page to find a more extensive list of packages in different languages (R, C++, ...).
 
 Note that the commands below are valid in Linux, search for equivalent commands if you are in MAC OS.
 The package is written in Python.
@@ -184,6 +188,10 @@ sudo apt-get install pip3   #for python 3
 #install guppy
 pip install guppy           #for python 2
 pip3 install guppy          #for python 3
+
+#Calculate the Kantorovich-Rubinstein (KR) metric, which is a generalization of UniFrac,
+#between different samples placed on the same reference tree.
+guppy kr src/*.jplace
 ```
 
 
