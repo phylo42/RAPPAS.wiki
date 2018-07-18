@@ -5,13 +5,13 @@ You will find here tutorials describing use cases of RAPPAS as well as comments 
 RAPPAS can be installed and run on Windows but you will need to adapt the commands accordingly.
 
 # Table of contents
-(#installation)
-A. [Detailed Installation]
+
+A. [Detailed Installation](#installation)
 * [Linux](#installation_linux)
 * [MAC OS](#installation_mac)
 
-(#tutorials)
-B. [Tutorials]
+
+B. [Tutorials](#tutorials)
 * [Tutorial n°1: Viral reads identification](#tuto1)
 * [Tutorial n°2: Bacterial diversity (from 16S rRNA)](#tuto2)
 
@@ -22,16 +22,16 @@ D. [A non-exhaustive list of other software related to phylogenetic placements](
 * [Placements visualisation](#placement_visualisation)
 * [Alternatives to RAPPAS](#placement_alternatives)
 
-
-# Detailed installation<a name="installation"></a>
+<a name="installation"></a>
+# Detailed installation
 
 ## Prerequisites
 
 - RAPPAS compilation requires a clean JDK 1.8 javac compiler installation. Java >=1.8 is a compulsory requirement as some operations are based on Lambda expressions.
 - Apache Ant is used to facilitate the compilation.
 
-## Debian distributions (Debian, Ubuntu, Mint ...)<a name="installation_linux"></a>
-
+<a name="installation_linux"></a>
+## Debian distributions (Debian, Ubuntu, Mint ...)
 1. If not already done, please install the OpenJDK libraries of the proprietary Oracle JDK 1.8.
 
 Using OpenJDK 1.8:
@@ -78,7 +78,8 @@ A simple test can be to display its help page:
 `java -jar dist/RAPPAS.jar -h`
 Note: `java -jar XXX.jar` calls the java interpreter on a jar archive. Any RAPPAS command-line option must appear after these elements.
 
-## MAC OS<a name="installation_mac"></a>
+<a name="installation_mac"></a>
+## MAC OS
 
 1. If not already done, install the OpenJDK libraries of the proprietary Oracle JDK 1.8.
 Download the JDK from the [Oracle JDK 8 webpage](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
@@ -115,12 +116,14 @@ A simple test can be to display its help page:
 `java -jar dist/RAPPAS.jar -h`
 Note: `java -jar XXX.jar` calls the java interpreter on a jar archive. Any RAPPAS command-line option must appear after these elements.
 
-# Tutorials<a name="tutorials"></a>
+<a name="tutorials"></a>
+# Tutorials
 
-## Tutorial n°1: Accurate identification of viruses<a name="tuto1"></a>
+<a name="tuto1"></a>
+## Tutorial n°1: Accurate identification of viruses
 
-
-## Tutorial n°2: Diversity estimation using bacterial 16S rRNAs<a name="tuto2"></a>
+<a name="tuto2"></a>
+## Tutorial n°2: Diversity estimation using bacterial 16S rRNAs
 
 This tutorial is an analogue to the tutorial provided on [this page](http://fhcrc.github.io/microbiome-demo/).
 It represents a typical case of bacterial community analysis.
