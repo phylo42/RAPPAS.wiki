@@ -15,9 +15,7 @@ B. [Tutorials](#tutorials)
 * [Tutorial n°1: Viral reads identification](#tuto1)
 * [Tutorial n°2: Bacterial diversity (from 16S rRNA)](#tuto2)
 
-C. [Comments on ancestral sequence reconstruction](#asr)
-
-D. [A non-exhaustive list of other software related to phylogenetic placements](#other_soft)
+C. [A non-exhaustive list of other software related to phylogenetic placements](#other_soft)
 * [Placements post-analysis](#placement_postanalysis)
 * [Placements visualisation](#placement_visualisation)
 * [Alternatives to RAPPAS](#placement_alternatives)
@@ -193,10 +191,6 @@ pip3 install guppy          #for python 3
 #between different samples placed on the same reference tree.
 guppy kr src/*.jplace
 ```
-
-<a name="asr"></a>
-
-# Comments on ancestral sequence reconstruction
 
 <a name="other_soft">
 
