@@ -32,7 +32,7 @@ D. [A non-exhaustive list of other software related to phylogenetic placements](
 
 <a name="installation_linux"></a>
 ## Debian distributions (Debian, Ubuntu, Mint ...)
-**1. If not already done, please install the OpenJDK libraries of the proprietary Oracle JDK 1.8.**
+**1. If not already done, please install the Java JDK libraries** 
 
 Using OpenJDK 1.8:
 ```
@@ -53,12 +53,12 @@ sudo apt-get install oracle-java8-installer
 sudo apt-get install oracle-java8-set-default
 ```
 
-**2. Install Apache Ant:**
+**2. Install Apache Ant**
 ```
 sudo apt-get install ant
 ```
 
-**If everything went fine, the command `java -version` should return lines similar to:**
+If everything went fine in steps 1 and 2, the command `java -version` should return lines similar to:
 ```
 java version "1.8.0_161"          <<--- the version must be > 1.8.x
 Java(TM) SE Runtime Environment (build 1.8.0_161-b12)
@@ -81,35 +81,37 @@ Note: `java -jar XXX.jar` calls the java interpreter on a jar archive. Any RAPPA
 <a name="installation_mac"></a>
 ## MAC OS
 
-**1. If not already done, install the proprietary Oracle JDK 1.8.**
+**1. If not already done, please install the Java JDK libraries** 
 Download the JDK from the [Oracle JDK 8 webpage](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
-**2. Unpack the jdk by running the file `jdk-8uxxx-macosx-x64.dmg`.**
+**2. Unpack the jdk**
 
-**3.Your JDK is installed. Note that you may have to explicitely export the JDK with the command:**
+By running the file `jdk-8uxxx-macosx-x64.dmg`.
+Your JDK is installed. Note that you may have to explicitely export the JDK with the command:
 `export JAVA_HOME=/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home`
 To avoid to reproduced this step, just add this line in your bash profile.
 
-**4. If everything went fine, the command `java -v` should return lines similar to:**
+If everything went fine, the command `java -v` should return lines similar to:
 ```
 java version "1.8.0_161"          <<--- the version must be > 1.8.x
 Java(TM) SE Runtime Environment (build 1.8.0_161-b12)
 Java HotSpot(TM) 64-Bit Server VM (build 25.161-b12, mixed mode)
 ``` 
-**5. Ant is bundle with the latest version of MAC OS. But if your need to install it:**
+**3. Build the Ant package***
+Ant is bundle with the latest version of MAC OS. But if you need to install it:
 ```
 #install brew if not already done
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew update
 brew install ant
 ```
-**6. Download and build RAPPAS**
+**4. Download and build RAPPAS**
 ```
 git clone -b master https://github.com/blinard-BIOINFO/RAPPAS.git
 cd RAPPAS && ant -f build-cli.xml
 ```
 
-**7. Test RAPPAS executable**
+**5. Test RAPPAS executable**
 
 If everything went fine, you should be able to launch RAPPAS.
 A simple test can be to display its help page:
@@ -137,30 +139,33 @@ It represents a typical case of bacterial community analysis.
 * Optionnally, visualize the placements in iTOL.
 
 
-**1. Download and build RAPPAS, move into the tutorial directory.**
+**1. Download and build RAPPAS**
 ```
 git clone -b master https://github.com/blinard-BIOINFO/RAPPAS.git
 cd RAPPAS && ant -f build-cli.xml
-cd ../tutorials/tutorial_2
-
+#if everything went fine, prints the program help:
+java -jar RAPPAS.jar -h       
 ```
 **2. Build the RAPPAS Database**
 ```
+cd ../tutorials/tutorial_2
 java -Xmx8G -jar ../../RAPPAS/dist/RAPPAS.jar -m b -w ./ -k 8 -r refalign.fasta -t reftree.nwk -s nucl -b 
 ```
-**Comments on parameters:**
-* The '-Xmx' option: sets the maximum amount of memory that can be accessed by the process. For instance, -Xmx1024m allocated a maximum of 1Gb, -Xmx16G wouls allow a maximum of 16Gb ...
-* The 'w' option: sets the working directory, in ths directory are created temporary and log files related to the database construction. At the end, the database file itself is also created in this directory. 
-* Impact of the '-k' parameter: higher values of k involve higher memory requirement (adapt the Xmx option accordingly). The impact of the size of k is reference dataset dependant, but for classical taxonomic markers (16S rRNAS, cox1, rbcl...) we observed very limited differences between different values of k (see RAPPAS manuscript).  k=8 is default and should be fine for many applications.
-* The '-b' option: sets the path to the binary of PhyML or PAML which is called during the step of ancestral sequence reconstruction. In our tests, PhyML was much faster than PAML but requires more memory. We recommend to use PhyML in most cases and try PAML only when very large reference trees and long reference alignments are considered.
-
+**Comments on commend-line parameters:**
+* _The '-Xmx' option_: sets the maximum amount of memory that can be accessed by the process. For instance, -Xmx1024m allocated a maximum of 1Gb, -Xmx16G wouls allow a maximum of 16Gb ...
+* _The 'w' option_: sets the working directory, in this directory are created temporary and log files related to the database construction. At the end, the database file itself is also created in this directory. 
+* _Impact of the '-k' parameter_: higher values of k involve higher memory requirement (adapt the Xmx option accordingly). The impact of the size of k is reference dataset dependant, but for classical taxonomic markers (16S rRNAS, cox1, rbcl...) we observed very limited differences between different values of k (see RAPPAS manuscript).  k=8 is default and should be fine for many applications.
+* _The '-b' option_: sets the path to the binary of PhyML or PAML which is called during the step of ancestral sequence reconstruction. In our tests, PhyML was much faster than PAML but requires more memory. We recommend to use PhyML in most cases and try PAML only when very large reference trees and long reference alignments are considered.
 
 **3. Place a sample of 1,000,000 amplicons**
 ```
 java -Xmx8G -jar ../../RAPPAS/dist/RAPPAS.jar -m p -d XXX.union -q sample.fasta -w ./
 ```
-**Comments on parameters:**
-* This produce a 'sample.fasta.jplace' file in the "/log" directoryof the working directory (option -w)
+**Comments on command-line parameters:**
+* _The '-d' options_: sets the path to the RAPPAS database file, created during the previous operation.
+
+This produces a 'sample.fasta.jplace' file in the "/log" directory of the working directory (option -w).
+The 'jplace' format has a published file specification (see here). The result file can be consequently loaded in many external software allowing the exploitation of the placement results.
 
 
 # Comments on ancestral sequence reconstruction<a name="asr"></a>
