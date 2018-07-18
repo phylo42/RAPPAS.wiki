@@ -81,7 +81,8 @@ Note: `java -jar XXX.jar` calls the java interpreter on a jar archive. Any RAPPA
 <a name="installation_mac"></a>
 ## MAC OS
 
-**1. If not already done, please install the Java JDK libraries** 
+**1. If not already done, please install the Java JDK libraries**
+
 Download the JDK from the [Oracle JDK 8 webpage](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
 **2. Unpack the jdk**
@@ -165,7 +166,25 @@ java -Xmx8G -jar ../../RAPPAS/dist/RAPPAS.jar -m p -d XXX.union -q sample.fasta 
 * _The '-d' options_: sets the path to the RAPPAS database file, created during the previous operation.
 
 This produces a 'sample.fasta.jplace' file in the "/log" directory of the working directory (option -w).
-The 'jplace' format has a published file specification (see here). The result file can be consequently loaded in many external software allowing the exploitation of the placement results.
+The 'jplace' format has a published file specification ([manuscript](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0031009)). 
+The result file can be consequently loaded in many external software allowing the exploitation of the placement results.
+
+**4. Basic Diversity analysis**
+
+In this example, the exploitation of phylogenetic placement results is based on the [GUPPY package](https://matsen.github.io/pplacer/generated_rst/guppy.html#introduction). It allows to produce different diversity indexes (OTU alpha diversity, Unifrac-like measures...) but also to compare the taxonomic content of different samples (not explored here).
+
+Note that the commands below are valid in Linux, search for equivalent commands if you are in MAC OS.
+The package is written in Python.
+
+```
+#If not already done, install the python package manager 'pip'
+sudo apt-get install pip    #for python 2
+sudo apt-get install pip3   #for python 3
+
+#install guppy
+pip install guppy           #for python 2
+pip3 install guppy          #for python 3
+```
 
 
 # Comments on ancestral sequence reconstruction<a name="asr"></a>
