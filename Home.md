@@ -133,9 +133,9 @@ It represents a typical case of bacterial community analysis.
 
 **The main steps of the approach are:**
 * Build a RAPPAS database from the reference tree.
-* Place 1 millions of amplicons on this reference.
-* Produce a diversity measure from the placement results.
-* Optionnally, visualize the placements in iTOL.
+* Place 1 million amplicons on this reference.
+* Produce a diversity measure from the placements.
+* Optionnally, visualise the placements in iTOL.
 
 
 **1. Download and build RAPPAS**
@@ -175,7 +175,7 @@ To know more about the statistics behind these measure, please read the document
 This package is only one of the possible package dedicated to the analysis of phylogenetic placement results.
 Visit the bottom of this page to find a [more extensive list](#placement_postanalysis) of packages in different languages (R, C++, ...).
 
-Note that the commands below are valid in Linux, search for equivalent commands if you are in MAC OS.
+Note that the commands below are valid in Linux, build equivalent commands if you are in MAC OS.
 The package is written in Python.
 
 ```
